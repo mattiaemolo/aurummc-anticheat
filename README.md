@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/social.png" alt="AurumAC — Anticheat banner" width="100%">
+  <img src="assets/hero.webp" alt="In-game screenshot of an AurumMC world, the server AurumAC protects" width="100%">
 </p>
 
 # AurumAC — Anticheat
@@ -31,10 +31,6 @@ Thresholds are set separately for each client profile: native Java, Java through
 
 - Languages: Java
 - Tools: Java, NeoForge, Bukkit, ViaProxy, Geyser, Floodgate
-
-## Previews
-
-![AurumMC server world](previews/cover.webp)
 
 ## Notes
 
